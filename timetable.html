@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AISAT - BTech CSE B Timetable</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f4;
+            color: #1a365d;
+        }
+
+        .header-container {
+            background-color: #fff;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .title-section {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .logo {
+            width: 100 px;
+            height: 80px;
+            border-radius: 8px;
+           align-items:left;
+        }
+
+        .institute-name {
+            font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+            font-weight: lighter;
+            color: #2c5aa0;
+            font-size: 1.8em;
+            margin: 0;
+        }
+
+        .course-info {
+            color:  #2c5aa0;
+            font-size: 1.1em;
+            margin: 5px 0 0 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            margin-top: 20px;
+            background-color: #fff;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+        th {
+            background-color: #4CAF50;
+            color: white;
+            text-transform: uppercase;
+            padding: 15px 12px;
+            text-align: center;
+        }
+
+        td {
+            padding: 12px;
+            text-align: center;
+            border: 1px solid #ddd;
+            color:#000000;
+        }
+
+        .day-header {
+            background-color: #4CAF50;
+            color: white;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        tr:hover {
+            background-color: #ddd;
+        }
+
+        h1 {
+            color: #2c5aa0;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="header-container">
+        <div class="title-section">
+            <img src="image.jpeg" alt="AISAT Logo" class="logo">
+            <div>
+                <h1 class="institute-name">ALBERTIAN INSTITUTE OF SCIENCE AND TECHNOLOGY</h1>
+                <div class="course-info">BTECH CSE B REGULAR CLASS TIMETABLE<br>2025-29</div>
+            </div>
+        </div>
+    </div>
+
+    <table>
+        <tr>
+            <th>Day / Time</th>
+            <th>08:00 - 08:45</th>
+            <th>09:10 - 09:55</th>
+            <th>10:00 - 10:45</th>
+            <th>10:50 - 11:35</th>
+            <th>11:55 - 12:40</th>
+            <th>12:45 - 01:30</th>
+        </tr>
+        <tr>
+            <td class="day-header">MONDAY</td>
+            <td colspan="2">CHEMISTRY/ATP LAB</td>
+            <td>ATP</td>
+            <td colspan="2">BEE LAB/BCE LAB</td>
+            <td>MATHEMATICS</td>
+        </tr>
+        <tr>
+            <td class="day-header">TUESDAY</td>
+            <td colspan="2">ENGINEERING GRAPHICS</td>
+            <td>CHEMISTRY</td>
+            <td>BEC<br>[ELECTRONICS]</td>
+            <td>BEE<br>[ELECTRICAL]</td>
+            <td>LS[LIFE SKILLS]</td>
+        </tr>
+        <tr>
+            <td class="day-header">WEDNESDAY</td>
+            <td>BEC<br>[ELECTRONICS]</td>
+            <td>ATP<br>[PYTHON]</td>
+            <td>MATHEMATICS</td>
+            <td>BEE<br>[ELECTRICAL]</td>
+            <td>CHEMISTRY</td>
+            <td>LT<br>[LANGUAGE TRAINING]</td>
+        </tr>
+        <tr>
+            <td class="day-header">THURSDAY</td>
+            <td>LS[LIFE SKILLS]</td>
+            <td>CHEMISTRY</td>
+            <td colspan="2">MATHEMATICS</td>
+            <td colspan="2">ENGINEERING<br>GRAPHICS</td>
+        </tr>
+        <tr>
+            <td class="day-header">FRIDAY</td>
+            <td>LS[LIFE SKILLS]</td>
+            <td>ATP<br>[PYTHON]</td>
+            <td colspan="2">ATP/CHEMISTRY LAB<br>[PYTHON]</td>
+            <td colspan="2">BCE LAB/BEE LAB</td>
+        </tr>
+        <tr>
+            <td class="day-header">SATURDAY</td>
+            <td>BEE<br>[ELECTRICAL]</td>
+            <td>ENGINEERING<br>GRAPHICS</td>
+            <td>BEC<br>[ELECTRONICS]</td>
+            <td>ACTIVITY</td>
+            <td>CHEMISTRY</td>
+            <td>ATP<br>[PYTHON]</td>
+        </tr>
+    </table>
+</body>
+</html>
